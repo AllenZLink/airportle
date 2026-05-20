@@ -1,0 +1,17 @@
+{
+  "files.exclude": {
+    "**/.DS_Store": true,
+    "**/.svelte-kit": true,
+    "**/build": true,
+    "**/node_modules": true,
+    "**/www.airportle.club": true
+  },
+  "search.exclude": {
+    "**/.svelte-kit": true,
+    "**/build": true,
+    "**/node_modules": true,
+    "**/package-lock.json": true,
+    "**/static/airports.json": true,
+    "**/www.airportle.club": true
+  }
+}

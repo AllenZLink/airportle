@@ -1,0 +1,25 @@
+{
+  "meta": {
+    "title": "Contact US | Airportle",
+    "description": "Contact the Airportle team with feedback, questions, corrections, or partnership notes.",
+    "path": "/contact-us",
+    "updatedAt": "2026-05-20"
+  },
+  "h1": "Contact US",
+  "intro": "Questions, feedback, corrections, and partnership notes can be sent to the Airportle team.",
+  "sections": [
+    {
+      "heading": "Email",
+      "paragraphs": [
+        "For general messages, contact us at info@airportle.net.",
+        "If you are reporting an airport code issue, please include the code, airport name, and any source that helps us review it."
+      ]
+    },
+    {
+      "heading": "Response time",
+      "paragraphs": [
+        "We review messages as time allows. Airportle is a lightweight daily puzzle site, so replies may not be immediate."
+      ]
+    }
+  ]
+}

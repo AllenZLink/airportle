@@ -1,0 +1,33 @@
+{
+  "meta": {
+    "title": "Terms of Service | Airportle",
+    "description": "Read the terms that apply when using www.airportle.net.",
+    "path": "/terms-of-service",
+    "updatedAt": "2026-05-20"
+  },
+  "h1": "Terms of Service",
+  "intro": "By using www.airportle.net, you agree to these terms.",
+  "sections": [
+    {
+      "heading": "Use of the site",
+      "paragraphs": [
+        "Airportle is provided as a casual puzzle game for personal, non-commercial use.",
+        "You agree not to misuse the site, interfere with its operation, or attempt to disrupt access for other users."
+      ]
+    },
+    {
+      "heading": "Content and accuracy",
+      "paragraphs": [
+        "Airport names, locations, and codes are provided for gameplay and informational reference.",
+        "We try to keep data useful and accurate, but airport information can change and may contain errors."
+      ]
+    },
+    {
+      "heading": "Changes",
+      "paragraphs": [
+        "We may update the game, content, data, or these terms at any time.",
+        "Continued use of the site after changes means you accept the updated terms."
+      ]
+    }
+  ]
+}

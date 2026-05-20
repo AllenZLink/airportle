@@ -1,0 +1,19 @@
+{
+  "meta": {
+    "title": "Change Log | Airportle",
+    "description": "Product updates and site changes for Airportle.",
+    "path": "/change-log",
+    "updatedAt": "2026-05-20"
+  },
+  "h1": "Change Log",
+  "intro": "Product updates and site changes for Airportle.",
+  "sections": [
+    {
+      "heading": "2026-05-20",
+      "paragraphs": [
+        "Migrated Airportle to a SvelteKit static site architecture.",
+        "Added TypeScript support, static prerendering, deferred airport data loading, informational sections, FAQ, footer navigation, and standalone content pages."
+      ]
+    }
+  ]
+}

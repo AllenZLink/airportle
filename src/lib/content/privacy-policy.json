@@ -1,0 +1,32 @@
+{
+  "meta": {
+    "title": "Privacy Policy | Airportle",
+    "description": "Learn how www.airportle.net handles local game data and basic contact information.",
+    "path": "/privacy-policy",
+    "updatedAt": "2026-05-20"
+  },
+  "h1": "Privacy Policy",
+  "intro": "This policy explains how www.airportle.net handles basic game data.",
+  "sections": [
+    {
+      "heading": "Local storage",
+      "paragraphs": [
+        "Airportle saves your game progress, statistics, streak, and guess distribution in your browser's local storage.",
+        "This information stays on your device unless your browser or extensions sync it elsewhere."
+      ]
+    },
+    {
+      "heading": "Personal information",
+      "paragraphs": [
+        "Airportle does not require an account to play.",
+        "If you contact us by email, we will receive the information you choose to send."
+      ]
+    },
+    {
+      "heading": "Data controls",
+      "paragraphs": [
+        "You can clear Airportle's local game data by clearing site data in your browser settings."
+      ]
+    }
+  ]
+}

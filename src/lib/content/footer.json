@@ -1,0 +1,18 @@
+{
+  "navigation": [
+    { "label": "Home", "href": "/", "title": "Go to Airportle home" },
+    { "label": "Contact US", "href": "/contact-us", "title": "Contact Airportle" },
+    { "label": "About", "href": "/about", "title": "About Airportle" },
+    { "label": "Terms of Service", "href": "/terms-of-service", "title": "Read the Terms of Service" },
+    { "label": "Privacy Policy", "href": "/privacy-policy", "title": "Read the Privacy Policy" },
+    { "label": "Change Log", "href": "/change-log", "title": "View the Airportle Change Log" }
+  ],
+  "backHome": {
+    "label": "Airportle",
+    "title": "Back to Airportle home"
+  },
+  "legal": [
+    "www.airportle.net is an independent airport code puzzle site.",
+    "Airport names, codes, and related references are used for identification and informational gameplay."
+  ]
+}

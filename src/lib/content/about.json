@@ -1,0 +1,26 @@
+{
+  "meta": {
+    "title": "About Airportle | Airportle",
+    "description": "Learn about Airportle, the daily airport code puzzle for travel geography and IATA code fans.",
+    "path": "/about",
+    "updatedAt": "2026-05-20"
+  },
+  "h1": "About Airportle",
+  "intro": "Airportle is a daily puzzle for people who enjoy airport codes, travel geography, and compact word games.",
+  "sections": [
+    {
+      "heading": "The idea",
+      "paragraphs": [
+        "Each puzzle asks you to guess one three-letter IATA airport code in six attempts.",
+        "The game combines the familiar color-clue format with a global airport code list."
+      ]
+    },
+    {
+      "heading": "The site",
+      "paragraphs": [
+        "Airportle is available at www.airportle.net and runs as a static web game.",
+        "Your game progress and statistics are saved locally in your browser."
+      ]
+    }
+  ]
+}
